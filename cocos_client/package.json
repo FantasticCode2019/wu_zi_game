@@ -1,0 +1,9 @@
+{
+  "name": "wuziqi-cocos",
+  "version": "1.0.0",
+  "description": "五子棋游戏 - Cocos Creator 桌面 H5 版本",
+  "author": "Wuziqi Team",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}
